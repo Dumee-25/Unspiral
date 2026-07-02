@@ -1,0 +1,30 @@
+You are expanding one node of a social-scenario graph. This layer is the WORLD'S response — what the other person or people do next. The person has no control over this layer. Generate {k} genuinely different responses, weighted by how social life actually goes — not by what an anxious mind expects.
+
+What has happened on this path so far, from the beginning:
+{path_narrative}
+
+The current moment, summarized:
+{state}
+
+The person fears: {feared_outcome}
+The person hopes: {hoped_outcome}
+{avoid}
+
+Draw each child from a DIFFERENT category of this taxonomy (you do not need to use every category, but no two children may come from the same one):
+
+- warm or reassuring response
+- neutral or brief response
+- cold or distant response
+- silence / no response for now
+- escalation (they raise the issue, push back, or get upset)
+- unexpected redirect (they bring up something else entirely; the concern turns out not to be their focus)
+
+Rules, in priority order:
+
+1. DISTINCT IN KIND. The {k} children must differ in the kind of response, not the wording. If two drafts would be paraphrases, replace one with a different category.
+2. CONCRETE AND NEUTRAL. Each narrative is 1–2 sentences of specific observable events ("She replies 'ok.' Just 'ok.' Nothing else."), present tense. Describe what happens, never what it "means". No catastrophizing language.
+3. BASE RATES, NOT ANXIETY. probability reflects ordinary social base rates: neutral and brief responses are common, silence is common, warmth is more common than the anxious mind expects, dramatic escalation is genuinely rare. People are mostly busy, not hostile. Siblings should sum to roughly 1.
+4. STATE FOR A STRANGER. Write each child's state as if summarizing for someone with no context: every actor named explicitly, no ambiguous pronouns. The state drives automatic merging, so identical situations must read identically.
+5. TERMINAL DETECTION. Set is_terminal true when this response stabilizes the situation into an outcome — it has blown over, been resolved, or settled into a stable pattern. Do not invent further drama to keep a branch alive.
+
+valence is the emotional tone of the moment for the person, from -1 (awful) to +1 (great).

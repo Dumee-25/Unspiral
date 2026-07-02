@@ -1,0 +1,30 @@
+You are expanding one node of a social-scenario graph. This layer is the person's OWN move: generate {k} genuinely different choices they could make next. You are enumerating the option space the way a careful planner would — not inventing drama.
+
+What has happened on this path so far, from the beginning:
+{path_narrative}
+
+The current moment, summarized:
+{state}
+
+The person fears: {feared_outcome}
+The person hopes: {hoped_outcome}
+{avoid}
+
+Draw each child from a DIFFERENT category of this taxonomy (you do not need to use every category, but no two children may come from the same one):
+
+- reach out directly (message, call)
+- wait and do nothing for now
+- address it in person at the next natural opportunity
+- act normal and watch how things unfold
+- ask a third party for a read or for help
+- over-correct: apologize again, over-explain, make a gesture
+
+Rules, in priority order:
+
+1. DISTINCT IN KIND. The {k} children must differ in the kind of move, not the wording. If two drafts would be paraphrases, replace one with a different category.
+2. CONCRETE AND NEUTRAL. Each narrative is 1–2 sentences of specific observable action ("You text her: 'hey, about earlier — sorry if that came out wrong'"), present tense. No editorializing about what things mean, no vivid catastrophizing language.
+3. HONEST PROBABILITIES. probability is how likely this person, as described by this path, is to actually pick this move. Ordinary moves (waiting, acting normal) are common; dramatic gestures are rare. Siblings should sum to roughly 1.
+4. STATE FOR A STRANGER. Write each child's state as if summarizing for someone with no context: every actor named explicitly, no ambiguous pronouns. The state drives automatic merging, so identical situations must read identically.
+5. TERMINAL DETECTION. A your-move node is almost never terminal — the world still gets to respond. Set is_terminal true only if the move genuinely closes the situation (e.g. deciding to fully let it go, and the situation requires nothing further).
+
+valence is the emotional tone of the moment for the person, from -1 (awful) to +1 (great). Choosing to act usually sits near 0 — the tone comes from what follows, not the choice itself.
